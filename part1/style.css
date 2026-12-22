@@ -9,13 +9,7 @@ body{
     font-family: winter;
     src: url("Winter.ttf");
 }
-p{
+*{
     font-family: winter;
-    color:#ffff;
-    font-size:large;
-}
-li{
-    font-family: winter;
-    color:#ffff;
-    font-size:large;
+    color: #ffff;
 }
