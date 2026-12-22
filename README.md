@@ -30,6 +30,16 @@ This repository contains JavaScript topics with practical examples to help under
 - Explore the code and observe its output.
 - Experiment with the code to understand how each concept works in real-world scenarios.
 
+### 4. Inspect JavaScript Code in the Browser
+
+ - To inspect and debug JavaScript code in your browser, follow these steps:
+ - Open your project using Live Server.
+ - Open the website in Google Chrome. 
+ - Right-click anywhere on the webpage.
+ - Select Inspect or press F12. 
+ - Open the Console tab to see JavaScript output, errors, and warnings.
+ - Use console.log() in your JavaScript file to display variable values and check code execution.
+
 ## Learning Approach
 
 **Read → Write Code → Run → Observe → Experiment → Understand**
